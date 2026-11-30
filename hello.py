@@ -8,3 +8,7 @@ def farewell():
 
 def welcome(name):
     return "hello, " + name
+
+
+def farewell_to(name):
+    return "goodbye, " + name
